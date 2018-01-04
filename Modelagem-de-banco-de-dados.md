@@ -23,5 +23,17 @@
   </p> 
 </img>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Na **figura 3** “Administração de cursos” é mostrado como foi funcionará a administração do curso, um “professor” pode cadastrar muitos “curso”. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;O “curso” possui relacionamento com diversas tabelas “tag”, “modulo”, “aluno” e “item_venda”. Seu relacionamento com a tabela “tag” serve para trabalhar em conjunto com os nomes de “curso” para facilitar a busca por cursos, exemplo: o curso tem seu nome “Java web” e dentro desse curso aborda varias outras tecnologias que trabalham ao lado do java web, com as “tag” você poderá encontrar o curso de Java web buscando por uma dessas tecnologias (“tag”) vinculada ao curso. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;O relacionamento de “curso” pra “modulo” se tem para categorizar os módulos de um curso que por sua vez se encarrega de exibir as aulas dai seu relacionamento com a tabela “aula” demostrando que um “modulo” possui muitas “aula” assim como um “curso” compõem de muitos “modulo”. 
+
+<img src="https://uploaddeimagens.com.br/images/001/237/764/original/AdministracaoDeCursos.png?1515098472" alt="Administração de cursos" title="Clique para ampliar">
+  <p align="center"> 
+    <b>Figura 3 - Administração de cursos</b> 
+  </p> 
+</img>
+
 “ ”
 &nbsp;&nbsp;&nbsp;&nbsp;
