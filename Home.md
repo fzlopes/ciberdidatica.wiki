@@ -4,7 +4,7 @@
 ## Ciberdidática é uma plataforma de ensino a distância que visa ensinar programação
 
 ***
-> A seguir encontram-se as etapas de desenvolvimento para o sistema
+> ## A seguir encontram-se as etapas de desenvolvimento para o sistema
 
 &nbsp;&nbsp;&nbsp;&nbsp;O portal EAD da Ciberdidática está sendo desenvolvido com base nas necessidades encontradas no levantamentos de requisitos, disponível em [Requisitos: Funcionais e não funcionais.](https://github.com/fzlopes/ciberdidatica/wiki/Requisitos-Funcionais-e-n%C3%A3o-funcionais)
 
