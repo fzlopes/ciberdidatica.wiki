@@ -4,6 +4,14 @@
 ## Ciberdidática é uma plataforma de ensino a distância que visa ensinar programação
 
 ***
-&nbsp;&nbsp;&nbsp;&nbsp;A seguir encontram-se as etapas de desenvolvimento para o sistema
+> A seguir encontram-se as etapas de desenvolvimento para o sistema
 
-### [Diário do desenvolvedor](https://github.com/fzlopes/ciberdidatica/wiki/Di%C3%A1rio-do-desenvolvedor )
+&nbsp;&nbsp;&nbsp;&nbsp;O portal EAD da Ciberdidática está sendo desenvolvido com base nas necessidades encontradas no levantamentos de requisitos, disponível em [Requisitos: Funcionais e não funcionais.](https://github.com/fzlopes/ciberdidatica/wiki/Requisitos-Funcionais-e-n%C3%A3o-funcionais) 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com base nos levantamentos de requisitos projetado a base de dados provisoria da aplicação exibida na **figura 1**.
+
+<img src="https://uploaddeimagens.com.br/images/001/237/658/original/er2.png?1515094148" alt="ER - Diagrama entidade relacionamento" title="Clique para ampliar">
+  <p align="center"> 
+    <b>Figura 1 - ER - Diagrama entidade relacionamento</b> 
+  </p> 
+</img>
