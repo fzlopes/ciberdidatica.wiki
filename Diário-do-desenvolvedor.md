@@ -1,3 +1,7 @@
+![Logo da Ciberdidática](https://uploaddeimagens.com.br/images/001/237/361/original/logotipoPreenchido.png?1515082284)
+
+***
+
 # Diário do desenvolvedor
 ## 05/01/2018
 * [Criado o diagrama de caso de uso](https://github.com/fzlopes/ciberdidatica/issues/24)
