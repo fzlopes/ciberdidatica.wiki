@@ -9,7 +9,7 @@
 </tr>
 
 <tr>
-  <td>Cadastro de Aluno (CRUD)</td>                     
+  <td>Cadastro de aluno (CRUD)</td>                     
   <td>Site responsivo </td>
 </tr>
 
@@ -19,12 +19,12 @@
 </tr>
 
 <tr>
-  <td>Cadastro de Curso (CRUD)</td>                     
+  <td>Cadastro de curso (CRUD)</td>                     
   <td>Camada de segurança </td>
 </tr>
 
 <tr>
-  <td>Cadastro de Tag's (CRUD)</td>                     
+  <td>Cadastro de tag's (CRUD)</td>                     
   <td></td>
 </tr>
 
@@ -34,7 +34,7 @@
 </tr>
 
 <tr>
-  <td>Cadastros das Aulas (CRUD)</td>       
+  <td>Cadastros das aulas (CRUD)</td>       
   <td></td>
 </tr>
 
@@ -44,7 +44,7 @@
 </tr>
 
 <tr>
-  <td>Painel do aluno (Dados cadastrais, cursos adquiridos e progresso) </td>       
+  <td>Painel do aluno (dados cadastrais, cursos adquiridos e progresso) </td>       
   <td></td>
 </tr>
 
@@ -54,7 +54,7 @@
 </tr>
 
 <tr>
-  <td>Pesquisa de Cursos (Por nome do curso por por tags)</td>       
+  <td>Pesquisa de cursos (por nome do curso por por tag's)</td>       
   <td></td>
 </tr>
 
@@ -94,7 +94,7 @@
 </tr>
 
 <tr>
-  <td>Marcar interesse ao curso (receber atualização por email sobre as promoções do curso) </td>                     
+  <td>Marcar interesse ao curso (receber atualização por e-mail sobre as promoções do curso) </td>                     
   <td></td>
 </tr>
 
@@ -104,17 +104,17 @@
 </tr>
 
 <tr>
-  <td>Feed de notícias (Novidades sobre programação, atualizações de cursos, promoções etc.) </td>                     
+  <td>Feed de notícias (novidades sobre programação, atualizações de cursos, promoções etc.) </td>                     
   <td> </td>
 </tr>
 
 <tr>
-  <td>Blog (Nossos artigos, Dicas e informações)</td>       
+  <td>Blog (nossos artigos, dicas e informações)</td>       
   <td></td>
 </tr>
 
 <tr>
-  <td>Ícone de notificação (Receba notificação quando ter notícia nova no feed ou resposta no seu comentário da aula)</td>       
+  <td>Ícone de notificação (receba notificação quando ter notícia nova no feed ou resposta no seu comentário da aula)</td>       
   <td></td>
 </tr>
 
@@ -149,7 +149,7 @@
 </tr>
 
 <tr>
-  <td>Networking (Bate Papo entre alunos) </td>       
+  <td>Networking (bate papo entre alunos) </td>       
   <td></td>
 </tr>
 
