@@ -6,4 +6,6 @@
 
 [Modelagem de banco de dados](https://github.com/fzlopes/ciberdidatica/wiki/Modelagem-de-banco-de-dados)
 
+[Diagrama de caso de uso](https://github.com/fzlopes/ciberdidatica/wiki/Diagrama-de-caso-de-uso)
+
 [Diário do desenvolvedor](https://github.com/fzlopes/ciberdidatica/wiki/Di%C3%A1rio-do-desenvolvedor )
