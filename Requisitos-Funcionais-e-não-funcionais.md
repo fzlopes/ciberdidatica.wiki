@@ -1,5 +1,10 @@
 ![Logo da Ciberdidática](https://uploaddeimagens.com.br/images/001/237/361/original/logotipoPreenchido.png?1515082284)
+
+***
+
 ## Requisitos: Funcionalidades do sistema
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nas tabelas a baixo são listadas todos os requisitos funcionais e não funcionais do projeto assim como os requisitos futuro do projeto.
 
 <table>
 
