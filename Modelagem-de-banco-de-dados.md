@@ -43,4 +43,13 @@
   </p> 
 </img>
 
+&nbsp;&nbsp;&nbsp;&nbsp;A “Aquisição de curso” tem o relacionamentos das tabelas “venda” e “promocao”, tendo a tabela “venda” com um relacionamento de muitos pra muito com a tabela “curso”, assim dando a origem da tabela “item_venda” que surgem com o proposito de poder persistir varias aquisições de cursos numa única venda. 
+de muitos pra muitos  
+
+<img src="https://uploaddeimagens.com.br/images/001/238/051/original/aquisicaoDeCursoP.png?1515112058" alt="Aquisição de curso" title="Clique para ampliar">
+  <p align="center"> 
+    <b>Figura 5 - Aquisição de curso</b> 
+  </p> 
+</img>
+
 &nbsp;&nbsp;&nbsp;&nbsp;
