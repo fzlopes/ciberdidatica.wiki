@@ -13,7 +13,7 @@ Na **figura 1** é demostrado o diagrama de caso de uso onde temos 3 autores sen
 &nbsp;&nbsp;&nbsp;&nbsp;O professor pode ter dois tipos de privilégios sendo eles apenas professor ou professor administrador.
 &nbsp;&nbsp;&nbsp;&nbsp;As ações de um professor comum é de operar cadastros como cursos, tags, módulos de curso, aulas, cidade e estados assim como também responde comentários das aulas 
 
-<img src="https://uploaddeimagens.com.br/images/001/238/676/original/UseCase_Diagram_Ciberdidatica.jpg?1515159433" alt="Diagrama de caso de uso" title="Clique para ampliar">
+<img src="https://uploaddeimagens.com.br/images/001/238/767/original/UseCase_Diagram_Ciberdidatica.jpg?1515161270" alt="Diagrama de caso de uso" title="Clique para ampliar">
   <p align="center"> 
     <b>Figura 1 - Diagrama de caso de uso</b> 
   </p> 
