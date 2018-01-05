@@ -43,7 +43,7 @@
   </p> 
 </img>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A “Aquisição de curso” tem o relacionamentos das tabelas “venda” e “promocao”, tendo a tabela “venda” com um relacionamento de muitos pra muito com a tabela “curso”, assim dando a origem da tabela “item_venda” que surgem com o proposito de poder persistir varias aquisições de cursos numa única venda. 
+&nbsp;&nbsp;&nbsp;&nbsp;A “Aquisição de curso” **figura 5** tem o relacionamentos das tabelas “venda” e “promocao”, tendo a tabela “venda” com um relacionamento de muitos pra muito com a tabela “curso”, assim dando a origem da tabela “item_venda” que surgem com o proposito de poder persistir varias aquisições de cursos numa única venda. 
 de muitos pra muitos  
 
 <img src="https://uploaddeimagens.com.br/images/001/238/051/original/aquisicaoDeCursoP.png?1515112058" alt="Aquisição de curso" title="Clique para ampliar">
@@ -52,4 +52,12 @@ de muitos pra muitos
   </p> 
 </img>
 
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;Na **figura 6** encontra-se as tabelas “aluno”, “cidade” e “estado”. A tabela “aluno” tem relacionamento com a tabela “venda” que tem como objetivo persistir uma venda enquanto o relacionamento com a tabela “curso” se deve para persistir um curso associado a um “aluno”. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;O relacionamento de “aluno” com a tabela de “cidade” se tem para evitar redundância de dado na base de dados, que por sua vez tem o mesmo principio com a tabela “estado” onde um estado possui muitas cidades.
+
+<img src="https://uploaddeimagens.com.br/images/001/238/195/original/alunoCidadeEstadoP.png?1515120286" alt="Tabela de aluno, cidade e estado" title="Clique para ampliar">
+  <p align="center"> 
+    <b>Figura 6 - Tabela de aluno, cidade e estado</b> 
+  </p> 
+</img>
