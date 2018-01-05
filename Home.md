@@ -11,7 +11,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Com base nos levantamentos de requisitos, foi projetado a base de dados provisoria da aplicação exibida na **figura 1**. [Ver mais](https://github.com/fzlopes/ciberdidatica/wiki/Modelagem-de-banco-de-dados)
 
-<img src="https://uploaddeimagens.com.br/images/001/237/658/original/er2.png?1515094148" alt="ER - Diagrama entidade relacionamento" title="Clique para ampliar">
+<img src="https://uploaddeimagens.com.br/images/001/238/224/original/erAtualizado.png?1515122500" alt="ER - Diagrama entidade relacionamento" title="Clique para ampliar">
   <p align="center"> 
     <b>Figura 1 - ER - Diagrama entidade relacionamento</b> 
   </p> 
