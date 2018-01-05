@@ -4,6 +4,7 @@
 
 # Diário do desenvolvedor
 ## 05/01/2018
+* [Criado o diagrama de classe](https://github.com/fzlopes/ciberdidatica/issues/18)
 * [Criado o diagrama de caso de uso](https://github.com/fzlopes/ciberdidatica/issues/24)
 * [Criado o repositório - l5 repository](https://github.com/fzlopes/ciberdidatica/issues/23)
 ## 04/01/2018
