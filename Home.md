@@ -24,3 +24,11 @@
     <b>Figura 2 - Diagrama de caso de uso</b> 
   </p> 
 </img>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com a base de dados montada e o diagrama de caso de uso concluído, foi elaborado a elaboração do diagrama de classe para o desenvolvimento da plataforma
+
+<img src="https://uploaddeimagens.com.br/images/001/239/134/original/Class_Diagram_Ciberdidatica_5.jpg?1515178007" alt="Diagrama de classe" title="Clique para ampliar">
+  <p align="center"> 
+    <b>Figura 3 - Diagrama de classe</b> 
+  </p> 
+</img>
