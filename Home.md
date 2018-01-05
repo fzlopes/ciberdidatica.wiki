@@ -17,4 +17,10 @@
   </p> 
 </img>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Após feito a elaboração da base de dado foi feito a elaboração do diagrama de caso de uso exibido na **figura 2**. 
 
+<img src="https://uploaddeimagens.com.br/images/001/238/676/original/UseCase_Diagram_Ciberdidatica.jpg?1515159433" alt="Diagrama de caso de uso" title="Clique para ampliar">
+  <p align="center"> 
+    <b>Figura 2 - Diagrama de caso de uso</b> 
+  </p> 
+</img>
