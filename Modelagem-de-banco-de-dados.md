@@ -2,6 +2,8 @@
 
 ***
 
+## Modelagem de banco de dados
+
 &nbsp;&nbsp;&nbsp;&nbsp;Na **figura 1** exibe a modelagem de banco de dados completa,para isso iremos dividir esse diagrama em varias partes para simplificar o entendimento das tabelas e seus relacionamentos entre si.
 
 <img src="https://uploaddeimagens.com.br/images/001/238/923/original/ERAtualizado.png?1515168331" alt="ER - Diagrama entidade relacionamento" title="Clique para ampliar">
