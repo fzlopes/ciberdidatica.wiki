@@ -24,6 +24,11 @@
 </tr>
 
 <tr>
+  <td>Cadastro de Tag's (CRUD)</td>                     
+  <td></td>
+</tr>
+
+<tr>
   <td>Cadastro de módulos dos cursos (CRUD)</td>       
   <td></td>
 </tr>
