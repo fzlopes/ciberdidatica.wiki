@@ -35,5 +35,12 @@
   </p> 
 </img>
 
-“ ”
+&nbsp;&nbsp;&nbsp;&nbsp;O relacionamento de “pergunta” com “resposta” apresentado na **figura 4** se tem para prestar suporte (ajudas com duvidas e afins) relacionado diretamente a tabela de “aula”, fazendo assim, cada aula ter suas perguntas para alunos e professores prestar o suporte, uma “pergunta” esta para muitas “resposta”.
+
+<img src="https://uploaddeimagens.com.br/images/001/238/030/original/suporteP.png?1515111227" alt="Suporte com perguntas e respostas" title="Clique para ampliar">
+  <p align="center"> 
+    <b>Figura 4 - Suporte com perguntas e respostas</b> 
+  </p> 
+</img>
+
 &nbsp;&nbsp;&nbsp;&nbsp;
