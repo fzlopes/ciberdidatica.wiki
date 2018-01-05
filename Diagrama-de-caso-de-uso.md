@@ -2,6 +2,7 @@
 
 ***
 
+## Diagrama de caso de uso
 
 Na **figura 1** é demostrado o diagrama de caso de uso onde temos 3 autores sendo eles
 
