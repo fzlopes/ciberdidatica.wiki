@@ -8,4 +8,8 @@
 
 [Diagrama de caso de uso](https://github.com/fzlopes/ciberdidatica/wiki/Diagrama-de-caso-de-uso)
 
+[Diagrama de classe](https://github.com/fzlopes/ciberdidatica/wiki/Diagrama-de-classe)
+
 [Diário do desenvolvedor](https://github.com/fzlopes/ciberdidatica/wiki/Di%C3%A1rio-do-desenvolvedor )
+
+
